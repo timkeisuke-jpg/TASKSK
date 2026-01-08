@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of TASKSK",
+  "description": "A high-performance, AI-integrated task management application featuring smart scheduling, habit tracking, and seamless cloud synchronization.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
